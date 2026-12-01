@@ -1,5 +1,5 @@
 import { useState } from "react";
-import "./Login.css";
+import "./login.css";
 import { API_URL } from "../../config.js";
 
 function Login({ onLogin }) {

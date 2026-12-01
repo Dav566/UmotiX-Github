@@ -1,7 +1,7 @@
 
 
 import { useState, useMemo } from "react";
-import Header from "./components/header.jsx";
+import Header from "./components/Header.jsx";
 import Body from "./components/BODY/Body.jsx";
 import Filters from "./components/CATALOGO/Filters.jsx";
 import ProductList from "./components/CATALOGO/ProductList.jsx";

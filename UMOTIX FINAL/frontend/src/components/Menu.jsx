@@ -1,4 +1,4 @@
-import "./menu.css";
+import "./Menu.css";
 
 function Menu() {
   return (
